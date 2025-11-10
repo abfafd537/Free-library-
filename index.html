@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Private Educational e-Library</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #fff;
+      padding: 24px 28px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      max-width: 360px;
+      width: 100%;
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 14px;
+      cursor: pointer;
+      background: #222;
+      color: #fff;
+    }
+    h1 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+    p {
+      font-size: 13px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Private Educational e-Library</h1>
+    <p>Enter the access code to open the library.</p>
+    <input id="codeInput" type="password" placeholder="Access code" />
+    <button onclick="enterLibrary()">Enter</button>
+    <p style="font-size:11px;color:#999;margin-top:8px;">
+      This site is for educational use. Share the code only with authorized users.
+    </p>
+  </div>
+
+  <script>
+    // غيّر الكود هذا إلى أي كلمة سر تحبها
+    const ACCESS_CODE = "12345";
+
+    function enterLibrary() {
+      const value = document.getElementById("codeInput").value.trim();
+      if (value === ACCESS_CODE) {
+        window.location.href = "home.html";
+      } else {
+        alert("Wrong code. Try again.");
+      }
+    }
+  </script>
+</body>
+</html>
